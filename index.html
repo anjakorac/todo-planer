@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do i planer obaveza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <span class="tag">JavaScript • localStorage</span>
+      <h1>To-Do i planer obaveza</h1>
+      <p>Organizuj školske i svakodnevne zadatke — ostaju sačuvani i posle osvežavanja stranice.</p>
+    </header>
+
+    <section class="card">
+      <form id="todo-form" class="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Šta treba uraditi? (npr. Završiti prezentaciju)"
+          autocomplete="off"
+        />
+        <select id="priority-select">
+          <option value="normal">Normalno</option>
+          <option value="high">Hitno</option>
+        </select>
+        <button type="submit" class="btn">Dodaj</button>
+      </form>
+
+      <div class="toolbar">
+        <div class="filters">
+          <button type="button" class="filter-btn active" data-filter="all">Sve</button>
+          <button type="button" class="filter-btn" data-filter="active">Aktivne</button>
+          <button type="button" class="filter-btn" data-filter="done">Završene</button>
+        </div>
+        <span id="counter" class="counter">0 preostalo</span>
+      </div>
+
+      <ul id="todo-list" class="todo-list"></ul>
+
+      <div class="bottom-bar">
+        <button type="button" id="clear-done-btn" class="btn btn-ghost">Obriši završene</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
